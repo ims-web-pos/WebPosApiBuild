@@ -1,0 +1,3 @@
+Error in file: DATEMITIINSERTFROM81.txt
+Error message: Cannot define PRIMARY KEY constraint on nullable column in table 'NepDate'.
+Could not create constraint or index. See previous errors.
