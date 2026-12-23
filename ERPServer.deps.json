@@ -16,13 +16,13 @@
           "Carter": "6.1.1",
           "ClosedXML": "0.95.2",
           "ComFunctionsLib": "1.0.2",
-          "CustomerLibrary": "1.0.21",
+          "CustomerLibrary": "1.0.22",
           "Dapper": "2.0.123",
           "EPPlus": "6.0.8",
           "ERPServer.DataAccess": "1.0.0",
           "ERPServer.ExcelExport": "1.0.8",
           "ERPServer.Models": "1.0.0",
-          "GrpcCacheClientHelper": "1.0.2",
+          "GrpcCacheClientHelper": "1.0.3",
           "HotChocolate.AspNetCore": "14.3.0",
           "IMS.JwtAuth.Library": "1.0.0",
           "IMSCustomFieldExtentions": "1.0.4",
@@ -241,7 +241,7 @@
           }
         }
       },
-      "CustomerLibrary/1.0.21": {
+      "CustomerLibrary/1.0.22": {
         "dependencies": {
           "Asp.Versioning.Http": "6.5.0",
           "Asp.Versioning.Mvc": "6.4.1",
@@ -249,8 +249,9 @@
           "Carter": "6.1.1",
           "Dapper": "2.0.123",
           "ERPServer.DataAccess": "1.0.0",
-          "GrpcCacheClientHelper": "1.0.2",
+          "GrpcCacheClientHelper": "1.0.3",
           "ImsPosLibraryCore.BusinessModels": "1.0.0",
+          "ImsPosLibraryCore.Models": "1.0.0",
           "MediatR": "12.0.1",
           "MediatR.Extensions.Microsoft.DependencyInjection": "11.0.0",
           "Newtonsoft.Json": "13.0.3",
@@ -432,7 +433,7 @@
           }
         }
       },
-      "GrpcCacheClientHelper/1.0.2": {
+      "GrpcCacheClientHelper/1.0.3": {
         "dependencies": {
           "Dapper": "2.0.123",
           "Google.Protobuf": "3.26.1",
@@ -5051,7 +5052,7 @@
       "ImsPosLibraryCore.BusinessModels/1.0.0": {
         "dependencies": {
           "Dapper.Contrib": "2.0.78",
-          "GrpcCacheClientHelper": "1.0.2",
+          "GrpcCacheClientHelper": "1.0.3",
           "ImsPosLibraryCore.Core": "1.0.0",
           "ImsPosLibraryCore.DataAccessLayer": "1.0.0",
           "ImsPosLibraryCore.Models": "1.0.0",
@@ -5249,12 +5250,12 @@
       "path": "csvhelper/29.0.0",
       "hashPath": "csvhelper.29.0.0.nupkg.sha512"
     },
-    "CustomerLibrary/1.0.21": {
+    "CustomerLibrary/1.0.22": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-+XKEy1k12h5J3eoPxVB/TmPIVAizYOIG8bxUTlGpW5PZQ3QQgIZAHHLrfVY9Awm4XxnkjTbXly0fZBVb31j58g==",
-      "path": "customerlibrary/1.0.21",
-      "hashPath": "customerlibrary.1.0.21.nupkg.sha512"
+      "sha512": "sha512-qgKT4/55ATRzGgJxIoDuc+IgIcpQA+PTnJhazugIuCLIr6bO/SAeKe4VoKDcSqQL+rPfoRcc/FewBYejsNancA==",
+      "path": "customerlibrary/1.0.22",
+      "hashPath": "customerlibrary.1.0.22.nupkg.sha512"
     },
     "Dapper/2.0.123": {
       "type": "package",
@@ -5368,12 +5369,12 @@
       "path": "grpc.net.common/2.62.0",
       "hashPath": "grpc.net.common.2.62.0.nupkg.sha512"
     },
-    "GrpcCacheClientHelper/1.0.2": {
+    "GrpcCacheClientHelper/1.0.3": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-miH8hUX8PgKktgEiwn0rscKuKtoBxrNXPRswmkpo4y8aacQRwQk6oY6FxBm/t9O00CJIR9TgPnXh3wlU/W8/Mw==",
-      "path": "grpccacheclienthelper/1.0.2",
-      "hashPath": "grpccacheclienthelper.1.0.2.nupkg.sha512"
+      "sha512": "sha512-MuiIuYcVnVeseDk8LRAAwLUB6GbVUkpErExvGmny07K8oqRsxAcp4JXicZyVr1EUu9JZn0G53T1Ps+LEX7Rq0Q==",
+      "path": "grpccacheclienthelper/1.0.3",
+      "hashPath": "grpccacheclienthelper.1.0.3.nupkg.sha512"
     },
     "HotChocolate/14.3.0": {
       "type": "package",
