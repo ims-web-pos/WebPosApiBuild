@@ -16,7 +16,7 @@
           "Carter": "6.1.1",
           "ClosedXML": "0.95.2",
           "ComFunctionsLib": "1.0.2",
-          "CustomerLibrary": "1.0.22",
+          "CustomerLibrary": "1.0.23",
           "Dapper": "2.0.123",
           "EPPlus": "6.0.8",
           "ERPServer.DataAccess": "1.0.0",
@@ -241,7 +241,7 @@
           }
         }
       },
-      "CustomerLibrary/1.0.22": {
+      "CustomerLibrary/1.0.23": {
         "dependencies": {
           "Asp.Versioning.Http": "6.5.0",
           "Asp.Versioning.Mvc": "6.4.1",
@@ -5250,12 +5250,12 @@
       "path": "csvhelper/29.0.0",
       "hashPath": "csvhelper.29.0.0.nupkg.sha512"
     },
-    "CustomerLibrary/1.0.22": {
+    "CustomerLibrary/1.0.23": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-qgKT4/55ATRzGgJxIoDuc+IgIcpQA+PTnJhazugIuCLIr6bO/SAeKe4VoKDcSqQL+rPfoRcc/FewBYejsNancA==",
-      "path": "customerlibrary/1.0.22",
-      "hashPath": "customerlibrary.1.0.22.nupkg.sha512"
+      "sha512": "sha512-WH6wGzXAdP2JacDcQXTqsYYhlmry7ImE55mfiFHtuwlp3oKJ/ejLfFeaxKooCjxhzUbNs3d3qxZSNNKvafTaxg==",
+      "path": "customerlibrary/1.0.23",
+      "hashPath": "customerlibrary.1.0.23.nupkg.sha512"
     },
     "Dapper/2.0.123": {
       "type": "package",
